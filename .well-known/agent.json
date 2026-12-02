@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "name": "ops-playbook-public",
+  "title": "Ops Playbook Compiler \u2014 Source-Verified Print, KDP & EPUB3 Preflight Engine",
+  "description": "Print-Ready A5 Multi-Track Field Operations Manual & SOP Book Compiler: HTML/CSS paged-media typography, role-colored tracks, callouts, and automated PDF build.",
+  "license": "MIT",
+  "url": "https://mohan-n-swamy.github.io/repos/ops-playbook-public/",
+  "repository": "https://github.com/mohan-n-swamy/ops-playbook-public",
+  "documentationUrl": "https://mohan-n-swamy.github.io/repos/ops-playbook-public/llms-full.txt",
+  "llmsTxtUrl": "https://mohan-n-swamy.github.io/repos/ops-playbook-public/llms.txt",
+  "aiManifestUrl": "https://mohan-n-swamy.github.io/repos/ops-playbook-public/ai-manifest.json",
+  "capabilities": [
+    "Single-source multi-edition TOC & Amazon KDP 6x9 trim/bleed/gutter engine (`build/toc.py`).",
+    "Directive-aware Markdown + `source:` provenance parser (`build/md.py`).",
+    "Mechanical number, contact, and verbatim-quote provenance verifier (`build/fact_gate.py`).",
+    "Deprecated-claim firewall (`build/conflict_gate.py`) and source-nuance completeness gate (`build/coverage_gate.py`).",
+    "Finished-PDF PyMuPDF box-breakout & ink-collision gate (`build/overlap_gate.py`, `build/pdf_gate.py`) and EPUB3 dark-mode/accessibility auditor (`build/audit_epub.py`)."
+  ],
+  "keywords": [
+    "sop",
+    "operations-manual",
+    "paged-media",
+    "print-css",
+    "documentation-generator",
+    "training-manual",
+    "design-system",
+    "html-to-pdf",
+    "open-source"
+  ]
+}

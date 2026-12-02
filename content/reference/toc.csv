@@ -1,0 +1,7 @@
+chapter,title,group,topic,status
+1,Safety & Readiness Standards, Readiness,1.1 Pre-shift equipment inspection,ready
+,,,1.2 Two-factor customer verification,ready
+HUB,,,,
+2,Relay Hub Cold-Chain Handover, Custody,2.1 Hub intake barcode scan within 15 minutes,ready
+FIELD,,,,
+3,On-Site Service & Escalation Protocol, Execution,3.1 Arrival window & customer briefing,ready

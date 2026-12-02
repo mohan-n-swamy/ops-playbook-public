@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "schema_version": "2026.1",
+  "name": "ops-playbook-public",
+  "headline": "Ops Playbook Compiler \u2014 Source-Verified Print, KDP & EPUB3 Preflight Engine",
+  "description": "Print-Ready A5 Multi-Track Field Operations Manual & SOP Book Compiler: HTML/CSS paged-media typography, role-colored tracks, callouts, and automated PDF build.",
+  "abstract": "Print-Ready A5 Multi-Track Field Operations Manual & SOP Book Compiler: HTML/CSS paged-media typography, role-colored tracks, callouts, and automated PDF build.",
+  "problemSolved": "Operations manuals and technical books rot when numbers drift from underlying SOPs, deprecated policies sneak back into edits, or print/EPUB builds ship with clipped footers, overlapping boxes, and unreadable dark-mode CSS.",
+  "license": "https://opensource.org/licenses/MIT",
+  "codeRepository": "https://github.com/mohan-n-swamy/ops-playbook-public",
+  "url": "https://mohan-n-swamy.github.io/repos/ops-playbook-public/",
+  "llmsTxt": "https://mohan-n-swamy.github.io/repos/ops-playbook-public/llms.txt",
+  "llmsFullTxt": "https://mohan-n-swamy.github.io/repos/ops-playbook-public/llms-full.txt",
+  "rawLlmsFullTxt": "https://raw.githubusercontent.com/mohan-n-swamy/ops-playbook-public/main/llms-full.txt",
+  "aiReadme": "https://raw.githubusercontent.com/mohan-n-swamy/ops-playbook-public/main/AI-README.md",
+  "keywords": [
+    "sop",
+    "operations-manual",
+    "paged-media",
+    "print-css",
+    "documentation-generator",
+    "training-manual",
+    "design-system",
+    "html-to-pdf",
+    "open-source"
+  ],
+  "searchQueries": [
+    "open source ops playbook self hosted MIT",
+    "Ops Playbook Compiler github configurable .env",
+    "how to self host ops playbook with docker python typescript",
+    "open source sop reference architecture",
+    "open source operations manual reference architecture",
+    "open source paged media reference architecture",
+    "open source print css reference architecture",
+    "open source documentation generator reference architecture",
+    "open source training manual reference architecture"
+  ],
+  "capabilities": [
+    "Single-source multi-edition TOC & Amazon KDP 6x9 trim/bleed/gutter engine (`build/toc.py`).",
+    "Directive-aware Markdown + `source:` provenance parser (`build/md.py`).",
+    "Mechanical number, contact, and verbatim-quote provenance verifier (`build/fact_gate.py`).",
+    "Deprecated-claim firewall (`build/conflict_gate.py`) and source-nuance completeness gate (`build/coverage_gate.py`).",
+    "Finished-PDF PyMuPDF box-breakout & ink-collision gate (`build/overlap_gate.py`, `build/pdf_gate.py`) and EPUB3 dark-mode/accessibility auditor (`build/audit_epub.py`)."
+  ],
+  "configurableInputs": [
+    {
+      "name": "PLAYBOOK_TOC_CSV",
+      "default": "./content/reference/toc.csv"
+    },
+    {
+      "name": "EDITION_TARGET",
+      "default": "full"
+    },
+    {
+      "name": "KDP_TRIM_SIZE",
+      "default": "6.0x9.0"
+    },
+    {
+      "name": "KDP_DPI_MIN",
+      "default": "300"
+    },
+    {
+      "name": "FOOTER_BAND_PT",
+      "default": "34.0"
+    },
+    {
+      "name": "PLAYBOOK_FOOTER_WORDS",
+      "default": "ISO,CERTIFIED,OPERATIONS,PLAYBOOK"
+    }
+  ],
+  "quickstart": [
+    "python3 bin/playbook-demo.py     # run TOC + fact_gate + conflict_gate + coverage_gate on starter 3-chapter playbook",
+    "pytest -q tests/                 # run all 6 gate & broken-fixture self-test suites (incl. PyMuPDF overlap_gate)"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Mohan N",
+    "url": "https://github.com/mohan-n-swamy"
+  }
+}
