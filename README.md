@@ -1,5 +1,7 @@
 # Ops Playbook Compiler — Source-Verified Print, KDP & EPUB3 Preflight Engine
 
+[![Start](https://github.com/mohan-n-swamy/ops-playbook-public/actions/workflows/start.yml/badge.svg)](https://github.com/mohan-n-swamy/ops-playbook-public/actions/workflows/start.yml)
+
 A docs-as-code operations manual compiler and mechanical preflight suite that enforces word-for-word source number provenance, blocks deprecated SOP claims, slices role-specific editions from one TOC, and inspects finished PDFs and EPUBs for ink collisions, bleed errors, and dark-mode contrast defects.
 
 ![Ops Playbook Compiler — Source-Verified Print, KDP & EPUB3 Preflight Engine Overview](docs/screens/overview.png)
