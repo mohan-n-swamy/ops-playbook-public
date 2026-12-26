@@ -1,5 +1,7 @@
 # Ops Playbook Compiler — Source-Verified Print, KDP & EPUB3 Preflight Engine
 
+[![Start](https://github.com/mohan-n-swamy/ops-playbook-public/actions/workflows/start.yml/badge.svg)](https://github.com/mohan-n-swamy/ops-playbook-public/actions/workflows/start.yml)
+
 A docs-as-code operations manual compiler and mechanical preflight suite that enforces word-for-word source number provenance, blocks deprecated SOP claims, slices role-specific editions from one TOC, and inspects finished PDFs and EPUBs for ink collisions, bleed errors, and dark-mode contrast defects.
 
 ![Ops Playbook Compiler — Source-Verified Print, KDP & EPUB3 Preflight Engine Overview](docs/screens/overview.png)
@@ -18,15 +20,15 @@ Operations manuals and technical books rot when numbers drift from underlying SO
 - Deprecated-claim firewall (`build/conflict_gate.py`) and source-nuance completeness gate (`build/coverage_gate.py`).
 - Finished-PDF PyMuPDF box-breakout & ink-collision gate (`build/overlap_gate.py`, `build/pdf_gate.py`) and EPUB3 dark-mode/accessibility auditor (`build/audit_epub.py`).
 
-## Quickstart (Under 5 Minutes)
+## Quickstart
 
 ```bash
-git clone https://github.com/mohan-n-swamy/ops-playbook-public.git
-cd ops-playbook-public
-cp .env.example .env
-python3 bin/playbook-demo.py     # run TOC + fact_gate + conflict_gate + coverage_gate on starter 3-chapter playbook
-pytest -q tests/                 # run all 6 gate & broken-fixture self-test suites (incl. PyMuPDF overlap_gate)
+git clone https://github.com/mohan-n-swamy/ops-playbook-public.git && cd ops-playbook-public && make start
 ```
+
+When it works, you see JSON gate-pass output from `bin/playbook-demo.py` followed by `6 passed` from `pytest`.
+
+Prerequisites: Python 3.10+ (with `venv` and `pip`), `make`.
 
 ## Configure for Your Organization
 
